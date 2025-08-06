@@ -1,0 +1,51 @@
+<script>(function(newUserAgent, vendor, platform, appVersion) {
+        var userAgentProp = {
+            configurable: true,
+            get: function () { return newUserAgent; }
+        };
+
+        try {
+            Object.defineProperty(window.navigator, 'userAgent', userAgentProp);
+        } catch (e) {
+            window.navigator = Object.create(navigator, {
+                userAgent: userAgentProp
+            });
+        }
+
+        if (vendor) {
+            Object.defineProperty(window.navigator, 'vendor', { get: function() { return vendor; } });
+        }
+
+        if (platform) {
+            Object.defineProperty(window.navigator, 'platform', { get: function() { return platform; } });
+        }
+
+        if (appVersion) {
+            Object.defineProperty(window.navigator, 'appVersion', { get: function() { return appVersion; } });
+        }
+    })("Mozilla/5.0 (Linux; Android 9; ZTE Blade A7 2019 Build/PPR1.180610.011; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/107.0.5304.141 Mobile Safari/537.36", "Google Inc.", "Android", "5.0 (Linux; Android 9; ZTE Blade A7 2019 Build/PPR1.180610.011; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/107.0.5304.141 Mobile Safari/537.36");</script><html>    <head>        <script src="https://hcaptcha.com/1/api.js?render=explicit&onload=loadedCallback" async defer></script>    </head>    <body>        <div class="h-captcha" id="h-captcha" data-sitekey="72d2f82-9594-4448-a875-47ded9a1898a"></div>        <script>            function loadedCallback() {   var widgetId = hcaptcha.render("h-captcha", {                    sitekey: "e4b28873-6852-49c0-9784-7231f004b96b",                     size: "normal",                     callback: "solvedCallback"                 });            }            function solvedCallback(hash) {                if (window.hcaptcha && typeof window.hcaptcha.getRespKey === "function") {                    var hash = "JSON::"+JSON.stringify({ gRecaptchaResponse: hash, respKey: window.hcaptcha.getRespKey() });                }                window.postMessage({                    type: "hcaptchaSolvedHash",                     hash: hash,                     taskId: 162750472,                     sitekey: "e4b28873-6852-49c0-9784-7231f004b96b"                 }, "*");            }        </script>    </body></html><script>(function(newUserAgent, vendor, platform, appVersion) {
+        var userAgentProp = {
+            configurable: true,
+            get: function () { return newUserAgent; }
+        };
+
+        try {
+            Object.defineProperty(window.navigator, 'userAgent', userAgentProp);
+        } catch (e) {
+            window.navigator = Object.create(navigator, {
+                userAgent: userAgentProp
+            });
+        }
+
+        if (vendor) {
+            Object.defineProperty(window.navigator, 'vendor', { get: function() { return vendor; } });
+        }
+
+        if (platform) {
+            Object.defineProperty(window.navigator, 'platform', { get: function() { return platform; } });
+        }
+
+        if (appVersion) {
+            Object.defineProperty(window.navigator, 'appVersion', { get: function() { return appVersion; } });
+        }
+    })("Mozilla/5.0 (Linux; Android 9; ZTE Blade A7 2019 Build/PPR1.180610.011; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/107.0.5304.141 Mobile Safari/537.36", "Google Inc.", "Android", "5.0 (Linux; Android 9; ZTE Blade A7 2019 Build/PPR1.180610.011; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/107.0.5304.141 Mobile Safari/537.36");</script><html>    <head>        <script src="https://hcaptcha.com/1/api.js?render=explicit&onload=loadedCallback" async defer></script>    </head>    <body>        <div class="h-captcha" id="h-captcha" data-sitekey="72d2f82-9594-4448-a875-47ded9a1898a"></div>        <script>            function loadedCallback() {   var widgetId = hcaptcha.render("h-captcha", {                    sitekey: "e4b28873-6852-49c0-9784-7231f004b96b",                     size: "normal",                     callback: "solvedCallback"                 });            }            function solvedCallback(hash) {                if (window.hcaptcha && typeof window.hcaptcha.getRespKey === "function") {                    var hash = "JSON::"+JSON.stringify({ gRecaptchaResponse: hash, respKey: window.hcaptcha.getRespKey() });                }                window.postMessage({                    type: "hcaptchaSolvedHash",                     hash: hash,                     taskId: 162750472,                     sitekey: "e4b28873-6852-49c0-9784-7231f004b96b"                 }, "*");            }        </script>    </body></html>
